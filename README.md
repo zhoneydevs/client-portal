@@ -1,4 +1,4 @@
-# Client Project Portal (Project 2)
+# Client Project Portal
 
 A web portal where project managers and clients see projects, milestones, tasks, and comments. Focus: PM workflow, status (On Track / At Risk / Blocked), roles (Manager vs Client), Kanban tasks, assignees, and a small activity log.
 
